@@ -1,4 +1,4 @@
-# 전공수업 프로젝트
+# 전공 수업 프로젝트
 
 ## 전기회로기초설계 · 2025년 2학기
 
@@ -27,3 +27,5 @@
 | [![2N5551 증폭기 회로도](../circuit-design-lab/images/amplifier-schematic.png)](../circuit-design-lab/images/amplifier-schematic.png) | [![입력 10 mV와 출력 1.161 V 파형](../circuit-design-lab/images/amplifier-waveform.png)](../circuit-design-lab/images/amplifier-waveform.png) |
 
 [브레드보드 구성과 측정값 보기](../circuit-design-lab/README.md)
+
+[포트폴리오 메인으로](../../README.md)
