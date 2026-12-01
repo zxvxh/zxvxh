@@ -4,7 +4,7 @@
 
 ### Motor Control · Robotics · Embedded Systems
 
-[대회·수상](#대회-및-수상-프로젝트) · [창업·연구](#창업연구해커톤) · [대외활동](#대외활동) · [교육·연수](#교육연수) · [자격·시험](#자격시험) · [학창 시절](#학창-시절-기록)
+[전공수업](#전공수업-프로젝트) · [대회·수상](#대회-및-수상-프로젝트) · [창업·연구](#창업연구해커톤) · [대외활동](#대외활동) · [교육·연수](#교육연수) · [자격·시험](#자격시험) · [학창 시절](#학창-시절-기록)
 
 [프로젝트 상세](projects/README.md) · [대외활동 상세·사진](activities/README.md) · [교육·연수 상세·사진](education/README.md)
 
@@ -12,6 +12,17 @@
 
 - **[PMSM 전류제어 연구](projects/E-SynC_학부생연구프로그램_성과발표회/README.md)** · PLECS에서 생성한 제어 코드를 STM32에 적용했습니다. 모터가 돌지 않았을 때 측정한 PWM 파형부터, 극성을 수정한 뒤 확인한 d축·q축 응답과 3상 전류까지 정리했습니다.
 - **[자이카 자율주행 실차 시험](projects/METAmobility_자율주행_자동차_경진대회/README.md)** · 실내 조명에서 출발 신호를 구분하고, S자 구간에서 AR 표지를 읽을 수 있도록 주행 속도를 조정했습니다. 현장 인식 화면과 주행 영상에서 시험 과정을 볼 수 있습니다.
+
+## 전공수업 프로젝트
+
+**[전기회로기초설계 · 회로 구성과 실험 결과](projects/circuit-design-lab/README.md)** · 2025년 2학기
+
+| 실험 | 설계 회로 | 오실로스코프 측정 파형 |
+| --- | --- | --- |
+| 직·병렬 분압 회로 | [![1 kΩ과 2 kΩ 저항으로 구성한 PSpice 회로도](projects/circuit-design-lab/images/divider-schematic.png)](projects/circuit-design-lab/images/divider-schematic.png) | [![100 kHz 정현파 입력 10 V와 R3 양단 전압 약 3.33 V](projects/circuit-design-lab/images/divider-waveform.png)](projects/circuit-design-lab/images/divider-waveform.png) |
+| BJT 공통 에미터 증폭기 | [![2N5551 공통 에미터 증폭기 회로도](projects/circuit-design-lab/images/amplifier-schematic.png)](projects/circuit-design-lab/images/amplifier-schematic.png) | [![50 kHz 입력 10 mV와 위상이 반전된 출력 1.161 V](projects/circuit-design-lab/images/amplifier-waveform.png)](projects/circuit-design-lab/images/amplifier-waveform.png) |
+
+분압 회로에서는 R3 양단에서 약 **3.33 V**를 측정했습니다. 증폭기에서는 컬렉터 저항을 100 Ω에서 470 Ω으로 바꾼 뒤 전압이득이 약 **40배에서 116.1배**로 높아졌습니다. 증폭기 파형의 세로 눈금은 입력 10 mV/div, 출력 1 V/div입니다.
 
 ## 대회 및 수상 프로젝트
 
