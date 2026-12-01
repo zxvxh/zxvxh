@@ -38,7 +38,9 @@ PMSM 초기 회전자 위치 검출과 제어기 구현에 관한 선행논문�
 | | |
 | --- | --- |
 | <a href="assets/literature-review.jpg"><img src="assets/thumbnails/literature-review-6af328.jpg" alt="PMSM 위치 검출과 제어 구현 관련 선행논문 검토" width="260" height="173"></a> | <a href="assets/pwm-waveform.jpg"><img src="assets/thumbnails/pwm-waveform-ad478a.jpg" alt="오실로스코프로 확인한 PWM 출력 파형" width="260" height="173"></a> |
-| <a href="assets/board-measurement.jpg"><img src="assets/thumbnails/board-measurement-17b710.jpg" alt="제어 보드와 인버터에 측정 프로브를 연결한 실험" width="260" height="173"></a> | <a href="assets/teknic-motor-lab.jpg"><img src="assets/teknic-motor-lab.jpg" alt="전류제어 실험에 사용한 Teknic M-2310P 모터" width="260" height="173"></a> |
+| <a href="assets/board-measurement.jpg"><img src="assets/thumbnails/board-measurement-17b710.jpg" alt="제어 보드와 인버터에 측정 프로브를 연결한 실험" width="260" height="173"></a> | <a href="assets/teknic-m2310p-product.jpg"><img src="assets/teknic-m2310p-product.jpg" alt="Teknic M-2310P-LN-04K 제품 사진 · 모터 선정 자료" width="260" height="173"></a> |
+
+오른쪽 아래는 실험에 사용한 Teknic M-2310P-LN-04K의 제품 사진입니다.
 
 ## 설계와 측정
 
