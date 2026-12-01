@@ -82,7 +82,9 @@ DC 링크 40 V, 스위칭 주파수 10 kHz에서 정렬과 구동을 나눠 측�
 
 ### 실험 환경과 측정 조건
 
-<a href="assets/experiment-setup.jpg"><img src="assets/thumbnails/experiment-setup-0058d8.jpg" alt="모터·인버터·제어 보드와 계측 장비를 연결한 실험 구성" width="260" height="173"></a>
+<a href="assets/lab-bench.jpg"><img src="assets/lab-bench.jpg" alt="실험대 왼쪽의 오실로스코프와 PMSM, 중앙의 제어 보드와 인버터, 오른쪽의 노트북과 DC 전원 공급기" width="260"></a>
+
+[실험 조건과 장비 구성 보기](assets/experiment-setup.jpg)
 
 ### 전류 응답과 실제 측정 파형
 
