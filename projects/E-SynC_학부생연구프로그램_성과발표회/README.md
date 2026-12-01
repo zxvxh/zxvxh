@@ -38,7 +38,7 @@ PMSM 초기 회전자 위치 검출과 제어기 구현에 관한 선행논문�
 | | |
 | --- | --- |
 | <a href="assets/literature-review.jpg"><img src="assets/thumbnails/literature-review-6af328.jpg" alt="PMSM 위치 검출과 제어 구현 관련 선행논문 검토" width="260" height="173"></a> | <a href="assets/pwm-waveform.jpg"><img src="assets/thumbnails/pwm-waveform-ad478a.jpg" alt="오실로스코프로 확인한 PWM 출력 파형" width="260" height="173"></a> |
-| <a href="assets/board-measurement.jpg"><img src="assets/thumbnails/board-measurement-17b710.jpg" alt="제어 보드와 인버터에 측정 프로브를 연결한 실험" width="260" height="173"></a> |  |
+| <a href="assets/board-measurement.jpg"><img src="assets/thumbnails/board-measurement-17b710.jpg" alt="제어 보드와 인버터에 측정 프로브를 연결한 실험" width="260" height="173"></a> | <a href="assets/teknic-motor-lab.jpg"><img src="assets/teknic-motor-lab.jpg" alt="전류제어 실험에 사용한 Teknic M-2310P 모터" width="260" height="173"></a> |
 
 ## 설계와 측정
 
@@ -70,9 +70,7 @@ DC 링크 40 V, 스위칭 주파수 10 kHz에서 정렬과 구동을 나눠 측�
 | | |
 | --- | --- |
 | <a href="assets/kiee-poster.jpg"><img src="assets/thumbnails/kiee-poster-62e492.jpg" alt="대한전기학회 PS2-50 모터 제어 연구 포스터 앞에서" width="260" height="173"></a> | <a href="assets/esync-award.jpg"><img src="assets/thumbnails/esync-award-1c27d7.jpg" alt="E-SynC! 학부연구 성과발표회 최우수상 수상 현장" width="260" height="173"></a> |
-| <a href="assets/kiee-autumn-badge.jpg"><img src="assets/thumbnails/kiee-autumn-badge-crop.jpg" alt="대한전기학회 전기기기 및 에너지변환시스템부문회 2026년 정기총회 및 추계학술대회 참가 명찰 · 김지호" width="260" height="173"></a> |  |
 
-대한전기학회 전기기기 및 에너지변환시스템부문회 2026년 정기총회 및 추계학술대회 참가 명찰
 
 ## 성과발표회 발표와 연구자료
 
