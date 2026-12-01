@@ -18,6 +18,8 @@
 
 ## 전공수업 프로젝트
 
+[실험 회로와 측정 파형 보기](coursework/README.md)
+
 | 과목 | 실험 | 결과 |
 | --- | --- | --- |
 | [전기회로기초설계](circuit-design-lab/README.md) | 직·병렬 분압 회로 설계 및 PSpice·실측 비교 | 100 kHz에서 R3 전압 약 3.33 V 측정 |
