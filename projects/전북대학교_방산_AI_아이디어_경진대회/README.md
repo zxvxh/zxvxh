@@ -18,3 +18,11 @@
 | <a href="assets/defense-ai-badge.jpg"><img src="assets/thumbnails/defense-ai-badge-crop.jpg" alt="2026 전북대학교 방산 AI 아이디어 경진대회 · 전선을 간다 · 10월 30일 전북대학교 학생회관 민주강당 참가 명찰 · 김지호" width="260" height="173"></a> |  |
 
 2026 전북대학교 방산 AI 아이디어 경진대회 · 전선을 간다 · 10월 30일 전북대학교 학생회관 민주강당 참가 명찰
+
+### 최우수상 시상식
+
+‘전선을 간다’ 팀은 2026년 12월 3일 전북대학교 학생타운 4층 민주강당에서 열린 성과공유회 & 커리어 멘토링데이에서 최우수상을 받았습니다. 상장에 기재된 날짜는 2026년 11월 9일이며, 수여자는 전북대학교 방산AI부트캠프사업단장입니다.
+
+| 시상 현장 | 최우수상 상장 |
+| --- | --- |
+| <a href="assets/dec03-stage.jpg"><img src="assets/thumbnails/dec03-stage-thumb.jpg" alt="전선을 간다 팀 최우수상 시상 현장" width="260" height="173"></a> | <a href="assets/dec03-cert.jpg"><img src="assets/thumbnails/dec03-cert-thumb.jpg" alt="김지호 최우수상 상장" width="260" height="173"></a> |
