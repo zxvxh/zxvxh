@@ -12,6 +12,14 @@
 
 [전체 포트폴리오](../../README.md)
 
+## 수상 증빙
+
+**2026 청년벤처클럽 아이디어 경진대회 최우수상** · 2026.10.16 · 전북대학교 창업교육센터
+
+<a href="assets/seatflow-award.jpg"><img src="assets/seatflow-award.jpg" alt="2026년 10월 16일 청년벤처클럽 아이디어 경진대회 최우수상 상장 사진" width="360"></a>
+
+*상장 원본 사진에서 해당 상장 부분만 발췌했습니다.*
+
 ## 좌석 관리 웹 체험
 
 [학생으로 체험하기](https://seatflow.site.aiapp.help/student) — 23번 좌석에서 이용 시작, 자리 비움, 복귀를 순서대로 확인할 수 있습니다.
