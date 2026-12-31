@@ -54,7 +54,9 @@ SeatFlow는 도서관이나 스터디카페에서 빈자리를 휴대폰으로 �
 
 2026년 12월 29일 전남대학교 G&R HUB에서 열린 본선에서 시트플로우를 발표했습니다. 책상 아래 센서로 착석 여부를 감지하고, 이용자가 QR 코드로 좌석 이용을 시작하거나 종료하는 방식을 소개했습니다.
 
-<a href="assets/scout-2026.jpg"><img src="assets/thumbnails/scout-2026.jpg" alt="전남대학교에서 호남·제주권 SCOUT 사업단장상 입선 상패를 든 시트플로우 참가자들" width="260" height="173"></a>
+| 시트플로우 본선 발표 | 입선 기념사진 |
+| --- | --- |
+| <a href="assets/scout-presentation.jpg"><img src="assets/thumbnails/scout-presentation.jpg" alt="예약 현황과 실제 좌석 이용 상태의 차이를 설명하는 김지호" width="260" height="173"></a> | <a href="assets/scout-2026.jpg"><img src="assets/thumbnails/scout-2026.jpg" alt="전남대학교에서 호남·제주권 SCOUT 사업단장상 입선 상패를 든 시트플로우 참가자들" width="260" height="173"></a> |
 
 [대회 모집 공고 및 운영 계획](https://startup.scnu.ac.kr/board.es?act=view&bid=0001&list_no=813&mid=a10401000000)
 
