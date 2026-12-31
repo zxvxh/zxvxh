@@ -26,6 +26,7 @@
 | [2026 METAmobility 자율주행 자동차 경진대회](projects/METAmobility_자율주행_자동차_경진대회/README.md) | 자이카 카메라·초음파 인식 및 실차 시험 | 장려상 |
 | [AI 활용 가상 브랜드 디자인 해커톤](projects/AI_활용_가상_브랜드_디자인_해커톤/README.md) | Wearable Physical AI Life 영상·포스터 기획 및 발표 | 장려상 |
 | [전북대학교 AI 활용 나만의 학습법 공모전](projects/전북대학교_AI_활용_나만의_학습법_공모전/README.md) | AI의 답변을 모터 전류 측정으로 검증한 학습 과정 | 입상 |
+| [2026 호남·제주권 대학생 창업경진대회](projects/SeatFlow/README.md#2026-호남제주권-대학생-창업경진대회) | 스마트 좌석 관리 서비스 시트플로우(SeatFlow) | 입선 |
 
 ## 창업·연구·해커톤
 
